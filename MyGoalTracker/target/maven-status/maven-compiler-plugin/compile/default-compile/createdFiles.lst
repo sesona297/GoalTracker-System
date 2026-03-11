@@ -1,0 +1,4 @@
+com\mycompany\mygoaltracker\connection\DBConnection.class
+com\mycompany\mygoaltracker\dao\GoalDAO.class
+com\mycompany\mygoaltracker\domain\GoalTracker.class
+com\mycompany\mygoaltracker\gui\GoalGui.class
